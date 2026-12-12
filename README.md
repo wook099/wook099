@@ -247,15 +247,11 @@
 <br/>
 
 <!-- ======================== ALGORITHM & BLOG ======================== -->
-<h2 align="center">🧩 Algorithm & ✍️ Blog</h2>
+<h2 align="center">🧩 Algorithm</h2>
 
 <p align="center">
   <a href="https://solved.ac/codnrud99">
     <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=codnrud99" alt="Solved.ac Profile" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://velog.io/@wook099/posts">
-    <img src="https://velog-readme-stats.vercel.app/api?name=wook099" alt="Velog Posts" />
   </a>
 </p>
 
