@@ -15,7 +15,6 @@
 </p>
 
 <a href="https://wook099.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-wook099.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://app.notion.com/p/297254c835e680ddb93cc2798387a40a"><img src="https://img.shields.io/badge/Resume-Notion-FFFFFF?style=for-the-badge&logo=notion&logoColor=black" /></a>
 <a href="https://velog.io/@wook099/posts"><img src="https://img.shields.io/badge/Velog-wook099-20C997?style=for-the-badge&logo=velog&logoColor=white" /></a>
 <a href="mailto:codnrud99@naver.com"><img src="https://img.shields.io/badge/Email-codnrud99@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
 
