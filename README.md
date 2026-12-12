@@ -33,6 +33,7 @@
     <td align="center" width="140"><b>Language</b></td>
     <td>
       <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -42,8 +43,20 @@
       <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
       <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
       <img src="https://img.shields.io/badge/JPA%20(Hibernate)-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+      <img src="https://img.shields.io/badge/MyBatis-DC382D?style=for-the-badge&logoColor=white" />
       <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" />
+      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
       <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI / RAG</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -65,10 +78,19 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Monitoring<br/>& Messaging</b></td>
+    <td align="center"><b>Messaging</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
+      <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
       <img src="https://img.shields.io/badge/FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Monitoring<br/>& Load Test</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+      <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+      <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
+      <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -89,6 +111,63 @@
 <h2 align="center">🚀 Projects</h2>
 
 <div align="center">
+
+<table>
+  <tr>
+    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">SonChae</a> <img src="https://img.shields.io/badge/진행%20중-FF6B6B?style=flat-square" /></th>
+    <th width="50%">🏭 <a href="https://github.com/wook099/SSAFY-AI-RAG">사출 불량 원인 분석 어시스턴트</a></th>
+  </tr>
+  <tr>
+    <td align="center">
+      재고관리 커머스 서비스 · 선착순 쿠폰<br/>
+      <sub>Backend · 동시성 제어 & 부하 테스트</sub>
+    </td>
+    <td align="center">
+      사출성형 불량의 원인 · 점검 · 안전 수칙을 근거 문서와 함께 알려주는 RAG<br/>
+      <sub>SSAFY AI 프로젝트</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li>🔒 쿠폰 발급 전략 비교: <b>비관적 락(FOR UPDATE)</b> vs <b>조건부 UPDATE</b> vs 락 없음</li>
+        <li>🚪 <b>Redis Lua 스크립트 관문</b>으로 매진 요청을 DB 전에 차단 (100장 기준 서버 p99 <b>2ms</b>)</li>
+        <li>📈 <b>k6 + Prometheus + Grafana</b>로 초당 1,000건 부하 측정, 단일 행 락 → 커넥션 풀 · Tomcat 스레드 고갈 병목 분석</li>
+        <li>📨 당첨자 DB 저장을 요청에서 분리하는 <b>Kafka 도입</b> 진행 중</li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>🔎 구조 기반 청킹 + <b>벡터 · BM25 하이브리드 검색(RRF)</b>으로 MRR <b>0.86</b></li>
+        <li>🗺 현장 용어 → 문서 용어 매핑으로 미성형 검색 Hit@3 <b>0 → 1.0</b></li>
+        <li>🧭 <b>LangGraph</b>로 재검색 · '근거 없음' 분기 · 근거 검증 후 재생성 · 작업자 입력 대기/재개</li>
+        <li>💻 로컬 bge-m3 임베딩: API 모델과 Hit@3 동일, 검색어 임베딩 <b>22ms vs 약 2.5초</b></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/MyBatis-DC382D?style=flat-square" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+      <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
+      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
+      <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" />
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
+      <img src="https://img.shields.io/badge/bge--m3-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <table>
   <tr>
