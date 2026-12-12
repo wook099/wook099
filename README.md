@@ -19,6 +19,10 @@
 <a href="https://velog.io/@wook099/posts"><img src="https://img.shields.io/badge/Velog-wook099-20C997?style=for-the-badge&logo=velog&logoColor=white" /></a>
 <a href="mailto:codnrud99@naver.com"><img src="https://img.shields.io/badge/Email-codnrud99@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=wook099&label=Profile%20Views&color=FF6B6B&style=flat-square" />
+
 </div>
 
 <br/>
@@ -240,10 +244,6 @@
   <img src="https://streak-stats.demolab.com?user=wook099&background=1A1B27&border=FFB86C&ring=FF6B6B&fire=FF6B6B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFB86C&sideLabels=FFB86C&dates=B0B0B0&hide_border=true&border_radius=10" />
 </p>
 
-<p align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=wook099&bg_color=1A1B27&color=FFB86C&line=FF6B6B&point=FFFFFF&area=true&area_color=FF6B6B&hide_border=true&radius=10" />
-</p>
-
 <br/>
 
 <!-- ======================== ALGORITHM & BLOG ======================== -->
@@ -258,14 +258,6 @@
 <br/>
 
 <!-- ======================== FOOTER ======================== -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=wook099&label=Profile%20Views&color=FF6B6B&style=flat-square" />
-</p>
-
-<p align="center">
-  <em>쾌적하고 깔끔한 코드를 구현하는 것을 목표로 하고 있습니다.</em>
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,100:FFB86C&height=100&section=footer" width="100%" />
 </p>
