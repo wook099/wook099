@@ -230,21 +230,6 @@
 </div>
 
 <br/>
-
-<!-- ======================== STATS ======================== -->
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wook099&show_icons=true&bg_color=1A1B27&title_color=FFB86C&icon_color=FF6B6B&text_color=E6E6E6&border_radius=10&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wook099&layout=compact&langs_count=6&bg_color=1A1B27&title_color=FFB86C&text_color=E6E6E6&border_radius=10&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=wook099&background=1A1B27&border=FFB86C&ring=FF6B6B&fire=FF6B6B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFB86C&sideLabels=FFB86C&dates=B0B0B0&hide_border=true&border_radius=10" />
-</p>
-
-<br/>
-
 <!-- ======================== ALGORITHM & BLOG ======================== -->
 <h2 align="center">🧩 Algorithm</h2>
 
