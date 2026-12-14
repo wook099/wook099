@@ -117,7 +117,7 @@
 
 <table>
   <tr>
-    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">SonChae</a> <img src="https://img.shields.io/badge/진행%20중-FF6B6B?style=flat-square" /></th>
+    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">채소니</a> <img src="https://img.shields.io/badge/진행%20중-FF6B6B?style=flat-square" /></th>
     <th width="50%">🏭 <a href="https://github.com/wook099/SSAFY-AI-RAG">사출 불량 원인 분석 어시스턴트</a></th>
   </tr>
   <tr>
