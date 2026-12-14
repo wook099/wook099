@@ -136,7 +136,7 @@
         <li>🔒 쿠폰 발급 전략 비교: <b>비관적 락(FOR UPDATE)</b> vs <b>조건부 UPDATE</b> vs 락 없음</li>
         <li>🚪 <b>Redis Lua 스크립트 관문</b>으로 매진 요청을 DB 전에 차단 (100장 기준 서버 p99 <b>2ms</b>)</li>
         <li>📈 <b>k6 + Prometheus + Grafana</b>로 초당 1,000건 부하 측정, 단일 행 락 → 커넥션 풀 · Tomcat 스레드 고갈 병목 분석</li>
-        <li>📨 당첨자 DB 저장을 요청에서 분리하는 <b>Kafka 도입</b> 진행 중</li>
+        <li>📨 <b>Kafka 비동기 배치 저장</b>으로 DB 커밋 <b>3,641 → 346회</b>, 커넥션 타임아웃 <b>157 → 0건</b></li>
       </ul>
     </td>
     <td valign="top">
