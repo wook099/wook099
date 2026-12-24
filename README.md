@@ -11,7 +11,6 @@
 
 <p>
   성능 최적화와 AI 기술을 결합해 <b>사용자 경험을 개선</b>하는 백엔드 개발자입니다.<br/>
-  기술적 논의를 통해 <b>트레이드오프</b>를 찾고, 더 나은 가치를 만드는 것을 좋아합니다.
 </p>
 
 <a href="https://wook099.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-wook099.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -117,7 +116,7 @@
 
 <table>
   <tr>
-    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">SonChae</a> <img src="https://img.shields.io/badge/진행%20중-FF6B6B?style=flat-square" /></th>
+    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">SonChae</a></th>
     <th width="50%">🏭 <a href="https://github.com/wook099/SSAFY-AI-RAG">사출 불량 원인 분석 어시스턴트</a></th>
   </tr>
   <tr>
