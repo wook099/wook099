@@ -72,7 +72,7 @@
 
 <table>
   <tr>
-    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">SonChae</a></th>
+    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">채소니</a></th>
     <th width="50%">🏭 <a href="https://github.com/wook099/SSAFY-AI-RAG">사출 불량 원인 분석 어시스턴트</a></th>
   </tr>
   <tr>
