@@ -32,76 +32,32 @@
 
 <table>
   <tr>
-    <td align="center" width="140"><b>Language</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    </td>
+    <td><b>Language</b></td>
+    <td><code>Java</code> <code>Python</code></td>
   </tr>
   <tr>
-    <td align="center"><b>Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
-      <img src="https://img.shields.io/badge/JPA%20(Hibernate)-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
-      <img src="https://img.shields.io/badge/MyBatis-DC382D?style=for-the-badge&logoColor=white" />
-      <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" />
-      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-      <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white" />
-    </td>
+    <td><b>Backend</b></td>
+    <td><code>Spring Boot</code> <code>Spring Security</code> <code>JPA (Hibernate)</code> <code>MyBatis</code> <code>JWT</code> <code>Thymeleaf</code></td>
   </tr>
   <tr>
-    <td align="center"><b>AI / RAG</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-      <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-    </td>
+    <td><b>AI / RAG</b></td>
+    <td><code>Spring AI</code> <code>LangGraph</code> <code>ChromaDB</code> <code>FastAPI</code> <code>Streamlit</code></td>
   </tr>
   <tr>
-    <td align="center"><b>Database</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-    </td>
+    <td><b>Data</b></td>
+    <td><code>MySQL</code> <code>PostgreSQL</code> <code>Redis</code> <code>Flyway</code> <code>Kafka</code> <code>Airflow</code></td>
   </tr>
   <tr>
-    <td align="center"><b>Infra</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
-      <img src="https://img.shields.io/badge/AWS%20RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-      <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
-    </td>
+    <td><b>Infra</b></td>
+    <td><code>AWS EC2</code> <code>AWS RDS</code> <code>Docker</code> <code>Cloudflare</code> <code>FCM</code></td>
   </tr>
   <tr>
-    <td align="center"><b>Messaging</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
-      <img src="https://img.shields.io/badge/FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-    </td>
+    <td><b>Monitoring</b></td>
+    <td><code>Prometheus</code> <code>Grafana</code> <code>Sentry</code> <code>k6</code></td>
   </tr>
   <tr>
-    <td align="center"><b>Monitoring<br/>& Load Test</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-      <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-      <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
-      <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-      <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
-    </td>
+    <td><b>Tools</b></td>
+    <td><code>GitHub</code> <code>Swagger</code> <code>Postman</code> <code>Notion</code></td>
   </tr>
 </table>
 
