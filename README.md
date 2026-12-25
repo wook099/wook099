@@ -28,13 +28,40 @@
 <!-- ======================== TECH STACK ======================== -->
 <h2 align="center">🛠 Tech Stack</h2>
 
-<p align="center">
-  <b>Backend</b> — Java · Spring Boot · Spring Security · JPA (Hibernate) · MyBatis · JWT · Flyway · Swagger · Thymeleaf<br/>
-  <b>AI / RAG</b> — Python · Spring AI · LangGraph · ChromaDB · FastAPI · Streamlit<br/>
-  <b>Data & Messaging</b> — MySQL · PostgreSQL · Redis · Kafka · Airflow · FCM<br/>
-  <b>Infra & Monitoring</b> — AWS (EC2, RDS) · Docker · Cloudflare · Prometheus · Grafana · Sentry · k6<br/>
-  <b>Tools</b> — GitHub · Postman · Notion
-</p>
+<div align="center">
+
+<table>
+  <tr>
+    <td><b>Language</b></td>
+    <td><code>Java</code> <code>Python</code></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><code>Spring Boot</code> <code>Spring Security</code> <code>JPA (Hibernate)</code> <code>MyBatis</code> <code>JWT</code> <code>Thymeleaf</code></td>
+  </tr>
+  <tr>
+    <td><b>AI / RAG</b></td>
+    <td><code>Spring AI</code> <code>LangGraph</code> <code>ChromaDB</code> <code>FastAPI</code> <code>Streamlit</code></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><code>MySQL</code> <code>PostgreSQL</code> <code>Redis</code> <code>Flyway</code> <code>Kafka</code> <code>Airflow</code></td>
+  </tr>
+  <tr>
+    <td><b>Infra</b></td>
+    <td><code>AWS EC2</code> <code>AWS RDS</code> <code>Docker</code> <code>Cloudflare</code> <code>FCM</code></td>
+  </tr>
+  <tr>
+    <td><b>Monitoring</b></td>
+    <td><code>Prometheus</code> <code>Grafana</code> <code>Sentry</code> <code>k6</code></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><code>GitHub</code> <code>Swagger</code> <code>Postman</code> <code>Notion</code></td>
+  </tr>
+</table>
+
+</div>
 
 <br/>
 
