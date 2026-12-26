@@ -72,7 +72,7 @@
 
 <table>
   <tr>
-    <th width="50%">🛒 <a href="https://github.com/Sony-Chae/BE">채소니</a></th>
+    <th width="50%"><a href="https://github.com/Sony-Chae/BE"><img src="assets/chaesoni.png" height="24" align="top" alt=""/> 채소니</a></th>
     <th width="50%">🏭 <a href="https://github.com/wook099/SSAFY-AI-RAG">사출 불량 원인 분석 어시스턴트</a></th>
   </tr>
   <tr>
@@ -129,8 +129,8 @@
 
 <table>
   <tr>
-    <th width="50%">🎨 <a href="https://github.com/ProjectArTrip/artrip_backend">ArtTrip</a></th>
-    <th width="50%">🏞 <a href="https://github.com/Sodosiro/Sodosiro_BE">소도시로</a></th>
+    <th width="50%"><a href="https://github.com/ProjectArTrip/artrip_backend"><img src="https://github.com/user-attachments/assets/d4706a8f-49b0-4c96-82c3-4a82616957cb" height="24" align="top" alt=""/> ArtTrip</a></th>
+    <th width="50%"><a href="https://github.com/Sodosiro/Sodosiro_BE"><img src="https://github.com/user-attachments/assets/a7354324-3fe3-4044-ac25-3830fc1a01a9" height="24" align="top" alt=""/> 소도시로</a></th>
   </tr>
   <tr>
     <td align="center">
