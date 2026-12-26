@@ -129,8 +129,8 @@
 
 <table>
   <tr>
-    <th width="50%">🎨 <a href="https://wook099.vercel.app/#arttrip">ArtTrip</a></th>
-    <th width="50%">🏞 <a href="https://wook099.vercel.app/#sodosiro">소도시로</a></th>
+    <th width="50%">🎨 <a href="https://github.com/ProjectArTrip/artrip_backend">ArtTrip</a></th>
+    <th width="50%">🏞 <a href="https://github.com/Sodosiro">소도시로</a></th>
   </tr>
   <tr>
     <td align="center">
