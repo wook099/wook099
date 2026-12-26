@@ -130,7 +130,7 @@
 <table>
   <tr>
     <th width="50%">🎨 <a href="https://github.com/ProjectArTrip/artrip_backend">ArtTrip</a></th>
-    <th width="50%">🏞 <a href="https://github.com/Sodosiro">소도시로</a></th>
+    <th width="50%">🏞 <a href="https://github.com/Sodosiro/Sodosiro_BE">소도시로</a></th>
   </tr>
   <tr>
     <td align="center">
