@@ -78,7 +78,7 @@
   <tr>
     <td align="center">
       재고관리 커머스 서비스 · 선착순 쿠폰<br/>
-      <sub>Backend · 동시성 제어 & 부하 테스트</sub>
+      <sub>2026.11 ~ 2026.12 · Full-stack 2명</sub>
     </td>
     <td align="center">
       사출성형 불량의 원인 · 점검 · 안전 수칙을 근거 문서와 함께 알려주는 RAG<br/>
@@ -154,7 +154,7 @@
     <td valign="top">
       <ul>
         <li>🤖 RAG 튜닝(장소 설명 재작성, 2단계 top-k) + LLM 응답 서버 검증으로 <b>할루시네이션 감소</b></li>
-        <li>🛟 LLM 호출 최대 3회 + <b>룰 기반 폴백</b></li>
+        <li>🛟 LLM 호출 최대 2회 + <b>룰 기반 폴백</b></li>
         <li>🚦 세마포어로 Kakao API 동시 호출 제어 + 200ms 지연 재시도</li>
         <li>🌀 Airflow로 관광 데이터 배치 수집</li>
       </ul>
